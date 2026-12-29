@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 38}, "map": {"version":3,"sources":["../../../../src/app/contact/page.tsx"],"sourcesContent":["import { ComingSoonPage } from \"@/components/ComingSoonPage\";\n\nexport default function ContactPage() {\n  return (\n    <ComingSoonPage\n      sectionName=\"Contact\"\n      description=\"The interactive project inquiry form is coming soon. In the meantime, send a direct email anytime.\"\n    />\n  );\n}\n"],"names":["ContactPage","sectionName","description"],"mappings":"gBAAA,EAAA,EAAA,CAAA,CAAA,wBAEe,SAASA,EACtB,MACE,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,CAAc,CAAA,CACbC,YAAY,UACZC,YAAY,sGAGlB"}},
+    {"offset": {"line": 0, "column": 256}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 263}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 290}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

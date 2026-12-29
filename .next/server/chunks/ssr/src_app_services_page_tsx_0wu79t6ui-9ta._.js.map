@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/services/page.tsx"],"sourcesContent":["import { ComingSoonPage } from \"@/components/ComingSoonPage\";\n\nexport default function ServicesPage() {\n  return (\n    <ComingSoonPage\n      sectionName=\"Services\"\n      description=\"Detailed packages for brand identity, graphic systems, and responsive web design are coming soon.\"\n    />\n  );\n}\n"],"names":["ServicesPage","sectionName","description"],"mappings":"gBAAA,EAAA,EAAA,CAAA,CAAA,wBAEe,SAASA,EACtB,MACE,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,CAAc,CAAA,CACbC,YAAY,WACZC,YAAY,qGAGlB"}},
+    {"offset": {"line": 0, "column": 257}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 264}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 292}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

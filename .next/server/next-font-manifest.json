@@ -1,0 +1,28 @@
+{
+  "app": {
+    "[project]/src/app/_not-found/page": [
+      "static/media/4a0b7dd978568ff2-s.p.3fofz6dws3mg0.woff2"
+    ],
+    "[project]/src/app/about/page": [
+      "static/media/4a0b7dd978568ff2-s.p.3fofz6dws3mg0.woff2"
+    ],
+    "[project]/src/app/contact/page": [
+      "static/media/4a0b7dd978568ff2-s.p.3fofz6dws3mg0.woff2"
+    ],
+    "[project]/src/app/page": [
+      "static/media/4a0b7dd978568ff2-s.p.3fofz6dws3mg0.woff2"
+    ],
+    "[project]/src/app/services/page": [
+      "static/media/4a0b7dd978568ff2-s.p.3fofz6dws3mg0.woff2"
+    ],
+    "[project]/src/app/work/[slug]/page": [
+      "static/media/4a0b7dd978568ff2-s.p.3fofz6dws3mg0.woff2"
+    ],
+    "[project]/src/app/work/page": [
+      "static/media/4a0b7dd978568ff2-s.p.3fofz6dws3mg0.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

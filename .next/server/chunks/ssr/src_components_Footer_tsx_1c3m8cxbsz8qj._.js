@@ -1,0 +1,3 @@
+(()=>{"use strict";module.exports=[33139,a=>{let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call Footer() from the server but Footer is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/src/components/Footer.tsx","Footer");a.s(["Footer",0,b])},95774,a=>{var b=a.i(33139);a.n(b)}];})()
+
+//# sourceMappingURL=src_components_Footer_tsx_1c3m8cxbsz8qj._.js.map
