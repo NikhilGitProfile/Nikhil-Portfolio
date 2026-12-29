@@ -1,9 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/about/page.tsx"],"sourcesContent":["import { ComingSoonPage } from \"@/components/ComingSoonPage\";\n\nexport default function AboutPage() {\n  return (\n    <ComingSoonPage\n      sectionName=\"About\"\n      description=\"The full story behind Nikhil Raut's design practice, tools, and creative background is coming soon.\"\n    />\n  );\n}\n"],"names":["AboutPage","sectionName","description"],"mappings":"gBAAA,EAAA,EAAA,CAAA,CAAA,wBAEe,SAASA,EACtB,MACE,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,CAAc,CAAA,CACbC,YAAY,QACZC,YAAY,uGAGlB"}},
-    {"offset": {"line": 0, "column": 256}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
-    {"offset": {"line": 0, "column": 263}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
-    {"offset": {"line": 0, "column": 291}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
-}
